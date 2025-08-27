@@ -1,3 +1,6 @@
+# CEDUP TIMBÓ
+# Alunos: Luciano A. Zumach e Leonardo Loes
+# 26/08/2025    2° 3
 from fastapi import FastAPI, HTTPException, status
 from pydantic import BaseModel
 from typing import Dict
@@ -64,3 +67,4 @@ def deletar_aluno(id: int):
 
     del db_alunos[id]
     return {"message": "Aluno deletado com sucesso!"}
+
